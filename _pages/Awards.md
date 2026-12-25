@@ -13,6 +13,7 @@ redirect_from:
 
 2026
 ------
+* National Young Talent
 * IEEE AWPL - Outstanding Reviewer Award (12 out of 1800+)
 * IEEE TAP - Top 200 Reviewers
 * IEEE OJAP - Outstanding Reviewers
